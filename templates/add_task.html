@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Add Task</h2>
+<form method="POST">
+    <label>Task Title</label>
+    <input type="text" name="title" required>
+    
+    <label>Task Description</label>
+    <textarea name="desc" required></textarea>
+    
+    <button type="submit">Add Task</button>
+</form>
+{% endblock %}
